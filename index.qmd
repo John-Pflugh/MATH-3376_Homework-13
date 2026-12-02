@@ -1,0 +1,29 @@
+---
+title: "John Pflugh"
+about:
+  id: about-heading
+  template: trestles
+  image: about.png
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:john.pflugh@ucdenver.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/John-Pflugh
+---
+
+:::{about-heading}
+
+## Skills
+- Adding integers
+- Subtracting integers
+- Multiplying fractions
+
+## Education
+- Attending the University of Colorado Denver
+- Majoring in Mathematics
+- Currently taking MATH 3376
+
+:::
